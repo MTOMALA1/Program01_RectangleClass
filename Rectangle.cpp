@@ -9,6 +9,7 @@ Knight::Knight(string characterName, int startingHealth, int startingAttack)
     HP = startingHealth;
     maxHP = startingHealth;
     attack = startingAttack;
+    lvl = 1;
 
 }
 void Knight::takeDmg(int damage)
@@ -38,5 +39,13 @@ void Knight::displayStats() const
     cout << "Name: " << name << '\n';
     cout << "Health: " << HP << "/" << maxHP << '\n';
     cout << "Attack Power: " << attack << '\n';
+    cout << "you level is: " << lvl << '\n';
+}
+void Knight::lvlUP()
+{
+    lvl++;
+    maxHP += 10;
+    HP = maxHP;
+    attack += 5;
 }
 

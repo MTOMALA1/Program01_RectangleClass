@@ -17,7 +17,10 @@ int main()
 
     player.takeDmg(30);
 
+    player.lvlUP();
+
     player.displayStats();
+
 
     return 0;
 }
